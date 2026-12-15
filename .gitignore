@@ -40,6 +40,8 @@ Content/StarterContent/*
 !Content/StarterContent/Shapes/
 !Content/StarterContent/Materials/
 !Content/StarterContent/Textures/
+!Content/StarterContent/Particles/
+!Content/StarterContent/Audio/
 Content/StarterContent/Textures/*
 !Content/StarterContent/Textures/T_Concrete_Grime_D.uasset
 !Content/StarterContent/Textures/T_Brick_Clay_Beveled_*.uasset
@@ -47,6 +49,9 @@ Content/StarterContent/Textures/*
 !Content/StarterContent/Textures/T_Metal_Rust_*.uasset
 !Content/StarterContent/Textures/T_MacroVariation.uasset
 !Content/StarterContent/Textures/T_Perlin_Noise_M.uasset
+!Content/StarterContent/Textures/T_Fire_*.uasset
+!Content/StarterContent/Textures/T_Smoke_*.uasset
+!Content/StarterContent/Textures/T_Spark_*.uasset
 Content/Characters/
 Content/ThirdPerson/
 Content/LevelPrototyping/
